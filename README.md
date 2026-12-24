@@ -177,7 +177,10 @@ Rerunning the data processing needs the original files and a Microsoft Fabric en
 
 ## 👨‍💻 Author
 
-**Ziad Ashraf Ibrahim**, [@ZiadAshraf85](https://github.com/ZiadAshraf85)
+## 👨‍💻 Ziad Ashraf Ibrahim
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZiadAshraf85)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ziad-ashraf-34391824b/)
 
 <div align="center">
 
