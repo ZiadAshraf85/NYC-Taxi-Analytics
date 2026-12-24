@@ -15,6 +15,47 @@
 An end-to-end data analytics project focused on exploring NYC Green Taxi trip records from 2017 and 2018. Using Microsoft Fabric, the project transforms large-scale trip data into actionable business insights through data exploration, analysis, and interactive visualization. It examines trip demand patterns, geographic distribution, revenue performance, and passenger behavior to uncover meaningful trends and support data-driven decision-making.
 
 ## 📸 Dashboard Preview
+An interactive dashboard designed to explore NYC Green Taxi data across five analytical perspectives.
+
+01. Executive Overview
+
+<p align="center">
+  <img src="docs/images/dashboard/01-executive-overview.svg" width="100%" alt="Executive Overview Dashboard"/>
+</p>
+
+High-level overview of trip volume, revenue, average fares, and overall demand performance.
+
+02. Time & Demand Analysis
+
+<p align="center">   <img src="docs/images/dashboard/02-time-demand-analysis.svg" width="100%" alt="Time and Demand Analysis Dashboard"/> </p>
+
+Explore temporal patterns in taxi demand across months, weekdays, and hours.
+
+03. Geographic Analysis
+
+<p align="center">   <img src="docs/images/dashboard/03-geographic-analysis.svg" width="100%" alt="Geographic Analysis Dashboard"/> </p>
+
+Analyze trip distribution across NYC boroughs, pickup and drop-off zones, and popular routes.
+
+04. Revenue & Fare Analysis
+
+<p align="center">
+  <img src="docs/images/dashboard/04-revenue-fare-analysis.svg" width="100%" alt="Revenue and Fare Analysis Dashboard"/>
+</p>
+
+Understand revenue trends, fare distribution, and differences in trip amounts.
+
+05. Trip Behavior & Operations
+
+<p align="center">
+  <img src="docs/images/dashboard/05-trip-behavior-operations.svg" width="100%" alt="Trip Behavior and Operations Dashboard"/>
+</p>
+
+Investigate trip characteristics and operational patterns to identify meaningful insights.
+
+<p align="center">
+  <i>Built to turn large-scale NYC taxi trip records into actionable analytical insights.</i>
+</p>
 
 The local React dashboard has five pages:
 
