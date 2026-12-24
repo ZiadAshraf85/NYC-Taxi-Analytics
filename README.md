@@ -12,7 +12,7 @@
 
 </div>
 
-An analytics project on NYC Green Taxi trip records, examining when and where trips happen and how trip amounts are distributed. The project uses Microsoft Fabric.
+An end-to-end data analytics project focused on exploring NYC Green Taxi trip records from 2017 and 2018. Using Microsoft Fabric, the project transforms large-scale trip data into actionable business insights through data exploration, analysis, and interactive visualization. It examines trip demand patterns, geographic distribution, revenue performance, and passenger behavior to uncover meaningful trends and support data-driven decision-making.
 
 ## 📸 Dashboard Preview
 
